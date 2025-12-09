@@ -18,11 +18,8 @@ def print_multiplication_table():
         table = multiplication_module.multiplication_table(n, limit)
         
         print(f"\nMultiplication Table of {n} up to {limit}:")
-        print("-" * 40)
-        
         for num, multiplier, result in table:
             print(f"{num} × {multiplier} = {result}")
-        
         
     except ValueError:
         print("Error: Please enter valid integer numbers!")
